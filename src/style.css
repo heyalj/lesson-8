@@ -1,0 +1,13 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f3f2f2;
+  font-family: 'Salesforce Sans', Arial, sans-serif;
+}
+
+#app {
+  min-height: 100vh;
+}
